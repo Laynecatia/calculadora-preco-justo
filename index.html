@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Preço Justo | Calcule o valor do seu trabalho</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Preço Justo</h1>
+      <p>Calcule o valor justo do seu produto artesanal — com carinho pelo seu tempo e talento 💕</p>
+    </header>
+
+    <section class="calculator">
+      <div class="input-group">
+        <label for="materiais">Custo dos materiais (R$)</label>
+        <input type="number" id="materiais" placeholder="Ex: 35.50" step="0.01" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="tempo">Tempo gasto (horas)</label>
+        <input type="number" id="tempo" placeholder="Ex: 2.5" step="0.1" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="valorHora">Valor por hora (R$)</label>
+        <input type="number" id="valorHora" placeholder="Ex: 25" value="25" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="lucro">Lucro desejado (%)</label>
+        <input type="number" id="lucro" placeholder="Ex: 30" value="30" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="quantidade">Quantidade produzida</label>
+        <input type="number" id="quantidade" placeholder="Ex: 1" value="1" min="1">
+      </div>
+
+      <button id="calcularBtn">Calcular Preço Justo</button>
+
+      <div id="resultado" class="resultado"></div>
+
+      <div class="bonus">
+  <p>✨ Quer levar um <strong>guia em PDF</strong> com dicas para precificar 10 produtos diferentes?</p>
+  <a href="guia-da-artesa.pdf" download="Guia_da_Artesa_Preco_Justo.pdf" class="download-btn">
+    Baixar Guia da Artesã (grátis)
+  </a>
+</div>
+    </section>
+
+    <footer>
+      <p>Feito com ❤️ para mulheres que transformam ideias em arte.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
